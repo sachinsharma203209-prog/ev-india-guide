@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0c29;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#24243e;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="60" y="500" width="200" height="4" fill="#00d4aa" rx="2"/>
+  <text x="60" y="560" font-family="Arial, sans-serif" font-size="16" fill="#aaa">EV-CHARGING</text>
+  <text x="60" y="120" font-family="Arial, sans-serif" font-size="48" fill="white" font-weight="bold">
+    <tspan>EV Charging Cost Per Km I</tspan>
+  </text>
+  <text x="60" y="180" font-family="Arial, sans-serif" font-size="48" fill="white" font-weight="bold">
+    <tspan>ndia 2026</tspan>
+  </text>
+  <text x="60" y="240" font-family="Arial, sans-serif" font-size="20" fill="#888">EV India Guide</text>
+  <circle cx="1100" cy="100" r="80" fill="#00d4aa" opacity="0.15"/>
+  <circle cx="1100" cy="100" r="50" fill="#00d4aa" opacity="0.25"/>
+  <text x="1075" y="115" font-family="Arial, sans-serif" font-size="40" fill="#00d4aa">EV</text>
+</svg>
